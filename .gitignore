@@ -1,0 +1,10 @@
+/data/systemos.port
+/frontend/node_modules/
+/frontend/.angular/cache/
+/frontend/dist/
+/frontend/out-tsc/
+
+# Project exclude paths
+/.gradle/
+/build/
+/build/classes/java/main/
